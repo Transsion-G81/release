@@ -69,3 +69,4 @@ Our releases ship that recovery inside `vendor_boot-<codename>.img`
 
 ## 📝 Notes
 - **Flashing may take a while**, and errors during this step are generally fine.
+- - **error on custom recovery**, kpostinstallrunner error blabla bla is fine just ignore it.
