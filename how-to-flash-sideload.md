@@ -109,3 +109,4 @@ minutes, this is normal.
 
 - **Flashing from a custom recovery instead?** See
   [`how-to-flash-recovery.md`](how-to-flash-recovery.md).
+- **error on custom recovery**, kpostinstallrunner error blabla bla is fine just ignore it.
