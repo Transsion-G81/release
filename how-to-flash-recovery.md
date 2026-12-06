@@ -68,7 +68,4 @@ Our releases ship that recovery inside `vendor_boot-<codename>.img`
 ---
 
 ## 📝 Notes
-
-- **Installing GApps?** They need a PC, so use
-  [`adb sideload`](how-to-flash-sideload.md) (after the ROM, before format data).
 - **Flashing may take a while**, and errors during this step are generally fine.
